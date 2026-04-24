@@ -1,0 +1,22 @@
+{
+  "name": "handover",
+  "version": "1.0.0",
+  "description": "Save and resume Claude Code sessions across /clear. Two skills: `handover` writes a structured HANDOFF.md, `pickup` reads it and continues the work.",
+  "author": {
+    "name": "Michalis Vasileiadis",
+    "url": "https://github.com/vmihalis"
+  },
+  "homepage": "https://github.com/vmihalis/claude-handover",
+  "repository": "https://github.com/vmihalis/claude-handover",
+  "license": "MIT",
+  "keywords": [
+    "handover",
+    "handoff",
+    "pickup",
+    "session",
+    "continuity",
+    "context",
+    "clear",
+    "resume"
+  ]
+}
